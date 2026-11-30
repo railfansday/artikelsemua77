@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Sitemap: https://railfansday.github.io/artikelsemua77/sitemap.xml
+Sitemap: https://railfansday.github.io/artikelsemua77/feed.xml
+Crawl-delay: 1
