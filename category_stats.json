@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-03T06:36:01.062898",
-  "total_articles": 1052,
+  "generated_at": "2026-12-04T07:42:53.584000",
+  "total_articles": 1227,
   "by_category": {
-    "General": 807,
-    "AI & Tech": 108,
-    "Business & Policy": 108,
-    "EV & Auto": 17,
-    "Gadgets": 4,
-    "Hardware & Chips": 8
+    "General": 936,
+    "Gadgets": 7,
+    "AI & Tech": 123,
+    "EV & Auto": 22,
+    "Business & Policy": 130,
+    "Hardware & Chips": 9
   },
   "top_sources": {
-    "Insurancebusinessmag": 545,
-    "Insurancejournal": 156,
-    "Commercialriskonline": 144,
-    "Businessinsurance": 77,
-    "Coverager": 37,
-    "Claimsjournal": 22,
-    "Riskandinsurance": 21,
-    "Carriermanagement": 16,
-    "Kffhealthnews": 12,
+    "Insurancebusinessmag": 615,
+    "Insurancejournal": 198,
+    "Commercialriskonline": 154,
+    "Businessinsurance": 96,
+    "Coverager": 46,
+    "Claimsjournal": 36,
+    "Riskandinsurance": 24,
+    "Carriermanagement": 23,
+    "Kffhealthnews": 13,
     "Insuredmine": 12,
     "Valuepenguin": 10
   }
