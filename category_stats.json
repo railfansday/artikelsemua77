@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T06:41:52.377793",
-  "total_articles": 1343,
+  "generated_at": "2026-12-05T20:02:42.431180",
+  "total_articles": 1351,
   "by_category": {
-    "General": 1023,
+    "General": 1031,
     "AI & Tech": 142,
     "Business & Policy": 137,
     "EV & Auto": 25,
@@ -10,16 +10,16 @@
     "Hardware & Chips": 9
   },
   "top_sources": {
-    "Insurancebusinessmag": 663,
-    "Insurancejournal": 221,
+    "Insurancebusinessmag": 664,
+    "Insurancejournal": 224,
     "Commercialriskonline": 158,
     "Businessinsurance": 116,
-    "Coverager": 48,
+    "Coverager": 50,
     "Claimsjournal": 39,
-    "Riskandinsurance": 29,
+    "Riskandinsurance": 30,
     "Carriermanagement": 28,
+    "Kffhealthnews": 16,
     "Insuredmine": 16,
-    "Kffhealthnews": 15,
     "Valuepenguin": 10
   }
 }
